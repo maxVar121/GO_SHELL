@@ -1,0 +1,11 @@
+{
+    "name": "/",
+    "type": "dir",
+    "children": {
+        "readme.txt": {
+            "name": "readme.txt",
+            "type": "file",
+            "content": "SGVsbG8sIFdvcmxkIQ=="
+        }
+    }
+}

@@ -1,0 +1,8 @@
+ls
+mkdir newdir
+ls
+cd newdir
+ls
+cd ..
+ls
+exit

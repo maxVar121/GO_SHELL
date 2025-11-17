@@ -1,0 +1,29 @@
+{
+    "name": "/",
+    "type": "dir",
+    "children": {
+        "level1": {
+            "name": "level1",
+            "type": "dir",
+            "children": {
+                "level2": {
+                    "name": "level2",
+                    "type": "dir",
+                    "children": {
+                        "level3": {
+                            "name": "level3",
+                            "type": "dir",
+                            "children": {
+                                "deep.txt": {
+                                    "name": "deep.txt",
+                                    "type": "file",
+                                    "content": "VGVzdCBkZWVwIGZpbGU="
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
